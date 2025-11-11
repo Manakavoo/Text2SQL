@@ -1,5 +1,8 @@
 # main.py
 
+import utils.http_session
+import utils.transport
+import utils.session
 from schema_manager import SchemaManager
 from query_manager import QueryManager
 
